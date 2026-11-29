@@ -23,3 +23,10 @@ Bennett, Brian. “Federal Webpages Go Dark as Trump Administration Removes Publ
 Tal, Liran. “Open Source Licenses: Types and Comparison.” Snyk. https://snyk.io/articles/open-source-licenses/.
 
 adbar. 2019. “GitHub - Adbar/Trafilatura: Python & Command-Line Tool to Gather Text and Metadata on the Web: Crawling, Scraping, Extraction, Output as CSV, JSON, HTML, MD, TXT, XML.” GitHub. 2019. https://github.com/adbar/trafilatura.
+
+### Page 4 Sources:
+Duffy, Clare. "AI ‘voice cloning’ scams are on the rise. Here’s how to protect yourself" CNN. 2026. https://edition.cnn.com/2026/05/29/tech/ai-voice-cloning-scams-protect-yourself
+
+Kirkebæk-Johansson, Laura. "Svindelforsøg var så overbevisende, at det kunne have snydt DI-direktørs mor" Dr.dk. 2026. https://www.dr.dk/nyheder/indland/svindelforsoeg-var-saa-overbevisende-det-kunne-have-snydt-di-direktoers-mor
+
+Stark, Felix Bekkersgaard. "DI-medarbejder forsøgt svindlet med Sandahls stemme" Danskindustri. 2026. https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/10/di-medarbejder-forsogt-svindlet-med-sandahl-stemme/

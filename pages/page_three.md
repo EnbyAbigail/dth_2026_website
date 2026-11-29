@@ -1,4 +1,4 @@
-# Page 3: Trafilatura
+# Page three: Trafilatura
 
 ## Trafilatura and How it Helps Historians
 
